@@ -6,6 +6,7 @@
 #show: metalogo.with(
   drop-tex: 0.14em,
   drop-xe: 0.14em,
+  drop-bib: 0.20em,
   kern-xe: -.09em,
   kern-el: -.09em,
   kern-et: -.08em,
@@ -13,6 +14,10 @@
   kern-at: -.10em,
   kern-te: -.08em,
   kern-ex: -.10em,
+  kern-bi: -.03em,
+  kern-ib: -.01em,
+  kern-bt: -.05em,
+  kern-bl: .02em,
 )
 
 #let manifest = toml("typst.toml")
@@ -72,6 +77,8 @@
   #variable("LuaLaTeX")[#LuaLaTeX]
   #colbreak()
   #variable("TeX")[#TeX]
+  #variable("BibTeX")[#BibTeX]
+  #variable("BibLaTeX")[#BibLaTeX]
 ]
 
 == Configuration
@@ -133,6 +140,26 @@
   [#LaTeXe],
   [#opt[kern-x2]],
   [#default(defaults.kern-x2)],
+
+  [B#kern(cfg.kern-bi)#smallcaps[i]],
+  [#BibTeX],
+  [#opt[kern-bi]],
+  [#default(defaults.kern-bi)],
+
+  [#smallcaps[i]#kern(cfg.kern-ib)#smallcaps[b]],
+  [#BibTeX],
+  [#opt[kern-ib]],
+  [#default(defaults.kern-ib)],
+
+  [#smallcaps[b]#kern(cfg.kern-bt)T],
+  [#BibTeX],
+  [#opt[kern-bt]],
+  [#default(defaults.kern-bt)],
+
+  [#smallcaps[b]#kern(cfg.kern-bl)L],
+  [#BibLaTeX],
+  [#opt[kern-bl]],
+  [#default(defaults.kern-bl)],
 )
 #let drops = table(
   columns: 4,
@@ -152,6 +179,11 @@
   [#LaTeX],
   [#opt[drop-a]],
   [#default(defaults.drop-a)],
+
+  [#drop(cfg.drop-bib)[E]],
+  [#BibTeX],
+  [#opt[drop-bib]],
+  [#default(defaults.drop-bib)],
 )
 
 #pad(y: 5mm)[

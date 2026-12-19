@@ -5,6 +5,7 @@
   drop-tex: 0.5em*ex,
   drop-xe: 0.5em*ex,
   drop-a: -.2em,
+  drop-bib: 0.7em*ex,
 
   kern-te: -.1667em,
   kern-ex: -.125em,
@@ -14,6 +15,10 @@
   kern-et: -.1667em,
   kern-el: -.125em,
   kern-x2: 0.15em,
+  kern-bi: -.05em,
+  kern-ib: -.025em,
+  kern-bt: -.08em,
+  kern-bl: .02em,
 )
 
 #let config = state("metalogo", defaults)
@@ -120,5 +125,31 @@
   kern(cfg.kern-x2)
   [2]
   [$attach(, b: #sym.epsilon)$]
+}]]
+
+#let Bib = context[#box[#{
+  let cfg = config.get()
+
+  [B]
+  kern(cfg.kern-bi)
+  smallcaps[i]
+  kern(cfg.kern-ib)
+  smallcaps[b]
+}]]
+
+#let BibTeX = context[#box[#{
+  let cfg = config.get()
+
+  Bib
+  kern(cfg.kern-bt)
+  TeX
+}]]
+
+#let BibLaTeX = context[#box[#{
+  let cfg = config.get()
+
+  Bib
+  kern(cfg.kern-bl)
+  LaTeX
 }]]
 
