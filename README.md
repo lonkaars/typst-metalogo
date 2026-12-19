@@ -7,7 +7,7 @@ Typeset LaTeX compiler logos in [typst](https://github.com/typst/typst).
 From [demo.typ](./demo.typ):
 
 ```typ
-#import "@preview/metalogo:1.2.0": TeX, LaTeX
+#import "@preview/metalogo:1.3.0": TeX, LaTeX
 
 #LaTeX is a typesetting system based on #TeX.
 ```
@@ -15,5 +15,5 @@ From [demo.typ](./demo.typ):
 
 All commands and configuration options are documented in [the manual][man].
 
-[man]: https://github.com/lonkaars/typst-metalogo/releases/download/1.2.0/manual.pdf
+[man]: https://github.com/lonkaars/typst-metalogo/releases/download/1.3.0/manual.pdf
 
