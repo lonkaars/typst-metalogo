@@ -11,7 +11,7 @@ From [demo.typ](./demo.typ):
 
 #LaTeX is a typesetting system based on #TeX.
 ```
-![](./demo.svg)
+![demo.typ typst output](./demo.svg)
 
 All commands and configuration options are documented in [the manual][man].
 

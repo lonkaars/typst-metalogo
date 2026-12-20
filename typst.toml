@@ -8,4 +8,7 @@ repository = "https://github.com/lonkaars/typst-metalogo"
 keywords = ["metalogo", "logo", "LaTeX", "compiler", "XeLaTeX", "XeTeX", "LuaLaTeX"]
 entrypoint = "metalogo.typ"
 compiler = "0.12.0"
-exclude = ["demo.typ", "demo.svg", "makefile", "manual.typ", ".editorconfig"]
+exclude = [".git", "demo.typ", "demo.svg", "makefile", "manual.typ", "manual.pdf", ".editorconfig"]
+
+[tool.package-check.lints]
+"src/kebab-case" = { allow.matches = [ '\<LaTeX\>', '\<LaTeXe\>', '\<Xe\>', '\<XeTeX\>', '\<XeLaTeX\>', '\<LuaTeX\>', '\<LuaLaTeX\>', '\<TeX\>', '\<Bib\>', '\<BibTeX\>', '\<BibLaTeX\>', ] }

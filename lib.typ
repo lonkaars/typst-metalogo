@@ -39,12 +39,12 @@
           c.at(key, default: none) != none,
           message: "metalogo: Unknown option \"" + key + "\""
         )
-        let expected_type = type(c.at(key))
-        let actual_type = type(value)
+        let expected-type = type(c.at(key))
+        let actual-type = type(value)
         assert(
-          expected_type == actual_type,
+          expected-type == actual-type,
           message: "metalogo: Option \"" + key + "\" has type `" +
-          str(expected_type) + "` but was assigned a `" + str(actual_type) + "`"
+          str(expected-type) + "` but was assigned a `" + str(actual-type) + "`"
         )
         c.insert(key, value)
       }
